@@ -11,7 +11,7 @@
 
 ThorVG for Swift is a lightweight wrapper around the [ThorVG C++ API](https://github.com/thorvg/thorvg), providing native support for vector graphics in Swift applications. This package currently only supports rendering Lottie animations and is actively evolving to include more features.
 
-**ThorVG Version:** `v0.14.7` (commit `e3a6bf`)   
+**ThorVG Version:** `v1.0.6` (build via `scripts/build_frameworks.sh`)   
 **Supported Platforms:** iOS 13.0+, macOS 10.15+
 
 ## Contents

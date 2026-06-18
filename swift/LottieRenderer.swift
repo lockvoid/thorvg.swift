@@ -55,7 +55,7 @@ public class LottieRenderer {
 
         let picture = lottie.animation.getPicture()
         picture.resize(canvas.size)
-        canvas.push(picture: picture)
+        canvas.add(picture: picture)
     }
 
     /// Renders a specific frame of the Lottie animation using a specified area of the content, applying optional rotation.

@@ -40,9 +40,10 @@ class Canvas {
         tvg_swcanvas_set_target(pointer, buffer, UInt32(stride), UInt32(size.width), UInt32(size.height), pixelFormat.colorspace)
     }
 
-    /// Pushes a picture onto the the canvas.
-    func push(picture: Picture) {
-        tvg_canvas_push(pointer, picture.pointer)
+    /// Adds a picture to the canvas. (ThorVG 1.0 renamed `tvg_canvas_push` →
+    /// `tvg_canvas_add` for its retained rendering model — see thorvg PR #4116.)
+    func add(picture: Picture) {
+        tvg_canvas_add(pointer, picture.pointer)
     }
 
     /// Updates the canvas.
