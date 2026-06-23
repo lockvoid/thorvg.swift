@@ -22,4 +22,6 @@ Packages/
 # Build artifacts (from build_frameworks.sh)
 build/
 lib/
-ThorVG.xcframework/
+# ThorVG.xcframework is committed (3.3M) so consumers can resolve this
+# package over a plain git URL — SPM clones don't run build_frameworks.sh.
+# Re-commit it after each rebuild.
